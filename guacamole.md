@@ -1,6 +1,7 @@
 #guacamole
 ##Ingredients
 * avocado
-* lemon
+* lime
 * salt
 ##Instructions
+An ill-considered change
